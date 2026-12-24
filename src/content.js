@@ -41,7 +41,8 @@ export const content = {
   beehiivSubscribeUrl: 'https://nobukichiwata.beehiiv.com/subscribe',
 
   contactHeading: 'contact',
-  contactText: 'for speaking, teaching, or anything else, send a message here.',
+  contactText:
+    "send me your travel plans to japan. give me a prophetic word. or if you for some reason don't have instagram and want to write me through here, this is your chance.",
   // TODO nobuki: paste the Formspree form ID here. It is public and safe
   // to commit. Spam layers live in App.jsx and in Formspree settings:
   // honeypot, time trap, Formshield filter, reCAPTCHA, domain restriction.
