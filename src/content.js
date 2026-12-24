@@ -35,14 +35,14 @@ export const content = {
 
   newsletterHeading: 'newsletter',
   newsletterText:
-    "tired of my silly little videos and you're actually looking to sign up to hear what is going on in asia? this is your prayers have been answered.",
+    "you're telling me that you're tired of my silly little videos and you're actually dying to find out about whats going on in asia?",
   // Until the beehiiv embed code is pasted in, the form sends people to
   // the beehiiv subscribe page, where beehiiv adds them automatically.
   beehiivSubscribeUrl: 'https://nobukichiwata.beehiiv.com/subscribe',
 
   contactHeading: 'contact',
   contactText:
-    "send me your travel plans to japan. give me a prophetic word. or if you for some reason don't have instagram and want to write me through here, this is your chance.",
+    "you want me to rate your travel plans to japan? or maybe you want to give me a prophetic word? or if you for some reason don't have instagram and want to write me through here, this is your chance",
   // TODO nobuki: paste the Formspree form ID here. It is public and safe
   // to commit. Spam layers live in App.jsx and in Formspree settings:
   // honeypot, time trap, Formshield filter, reCAPTCHA, domain restriction.
