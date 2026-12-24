@@ -1,10 +1,19 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { content as c } from './content.js'
 
 // One page, one column, top to bottom.
 // name -> bio -> read more -> ministry -> personal -> newsletter -> contact
 export default function App() {
   const [open, setOpen] = useState(false)
+
+  // Anchor links such as nobukichiwata.xyz/#newsletter land straight on
+  // that section. React renders after the browser looks for the anchor,
+  // so scroll to it once the page exists.
+  useEffect(() => {
+    if (!window.location.hash) return
+    const target = document.querySelector(window.location.hash)
+    if (target) target.scrollIntoView()
+  }, [])
 
   return (
     <main className="page">
@@ -39,7 +48,7 @@ export default function App() {
         </section>
       ))}
 
-      <section>
+      <section id="newsletter">
         <h2>{c.newsletterHeading}</h2>
         <p className="bio">{c.newsletterText}</p>
         {/* TODO: replace this form with the beehiiv embed once the
@@ -56,7 +65,7 @@ export default function App() {
         </form>
       </section>
 
-      <section>
+      <section id="contact">
         <h2>{c.contactHeading}</h2>
         <p className="bio">{c.contactText}</p>
         <ContactForm />
