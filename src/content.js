@@ -35,7 +35,7 @@ export const content = {
 
   newsletterHeading: 'newsletter',
   newsletterText:
-    'sign up here to stay up to date with what i am doing in asia',
+    "tired of my silly little videos and you're actually looking to sign up to hear what is going on in asia? this is your prayers have been answered.",
   // Until the beehiiv embed code is pasted in, the form sends people to
   // the beehiiv subscribe page, where beehiiv adds them automatically.
   beehiivSubscribeUrl: 'https://nobukichiwata.beehiiv.com/subscribe',
