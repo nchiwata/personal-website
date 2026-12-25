@@ -36,9 +36,11 @@ export const content = {
   newsletterHeading: 'newsletter',
   newsletterText:
     "you're telling me that you're tired of my silly little videos and you're actually dying to find out about whats going on in asia?",
-  // Until the beehiiv embed code is pasted in, the form sends people to
-  // the beehiiv subscribe page, where beehiiv adds them automatically.
-  beehiivSubscribeUrl: 'https://nobukichiwata.beehiiv.com/subscribe',
+  // Beehiiv embedded subscribe form, styled in beehiiv to match this page:
+  // slim, inline, no header, Helvetica, placeholder email, button enter,
+  // square corners, no padding. Signup finishes on this page.
+  beehiivFormUrl:
+    'https://subscribe-forms.beehiiv.com/a59f3fe0-88dc-4450-9891-2028ef8c0230',
 
   contactHeading: 'contact',
   contactText:

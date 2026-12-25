@@ -67,6 +67,14 @@ h2 {
   text-decoration: underline;
 }
 
+.beehiiv-embed-wrap {
+  margin-top: 18px;
+}
+.beehiiv-embed {
+  display: block;
+  border: 0;
+}
+
 .signup {
   display: flex;
   margin-top: 18px;

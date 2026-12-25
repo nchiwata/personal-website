@@ -51,18 +51,7 @@ export default function App() {
       <section id="newsletter">
         <h2>{c.newsletterHeading}</h2>
         <p className="bio">{c.newsletterText}</p>
-        {/* TODO: replace this form with the beehiiv embed once the
-            subscribe form styling is finished in beehiiv. */}
-        <form className="signup" action={c.beehiivSubscribeUrl} method="get">
-          <input
-            type="email"
-            name="email"
-            placeholder="email"
-            aria-label="email"
-            required
-          />
-          <button type="submit">enter</button>
-        </form>
+        <BeehiivEmbed />
       </section>
 
       <section id="contact">
@@ -71,6 +60,40 @@ export default function App() {
         <ContactForm />
       </section>
     </main>
+  )
+}
+
+// Beehiiv embed. The script is beehiiv's own embed helper, loaded once.
+// The iframe is the subscribe form itself, styled in beehiiv to match
+// this page, so signup finishes here instead of on beehiiv's site.
+function BeehiivEmbed() {
+  useEffect(() => {
+    const script = document.createElement('script')
+    script.async = true
+    script.src = 'https://subscribe-forms.beehiiv.com/embed.js'
+    document.body.appendChild(script)
+    return () => script.remove()
+  }, [])
+
+  return (
+    <div className="beehiiv-embed-wrap">
+      <iframe
+        src={c.beehiivFormUrl}
+        className="beehiiv-embed"
+        title="newsletter signup"
+        frameBorder="0"
+        scrolling="no"
+        style={{
+          width: '100%',
+          height: '46px',
+          margin: 0,
+          borderRadius: '0px',
+          backgroundColor: 'transparent',
+          boxShadow: 'none',
+          maxWidth: '100%',
+        }}
+      />
+    </div>
   )
 }
 
