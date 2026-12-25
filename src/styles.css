@@ -21,13 +21,13 @@ h1 {
   font-size: 27px;
   font-weight: 700;
   line-height: 1.2;
-  margin: 0 0 14px;
+  margin: 0 0 22px;
 }
 
 .bio {
-  font-size: 19px;
-  line-height: 1.45;
-  margin: 0 0 14px;
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0 0 16px;
 }
 
 .read-more {
@@ -47,7 +47,7 @@ h2 {
   font-size: 20px;
   font-weight: 700;
   line-height: 1.2;
-  margin: 38px 0 12px;
+  margin: 38px 0 18px;
 }
 
 .links {
@@ -56,8 +56,8 @@ h2 {
   padding: 0;
 }
 .links li {
-  font-size: 19px;
-  line-height: 1.55;
+  font-size: 17px;
+  line-height: 1.65;
 }
 .links a {
   color: #000;
@@ -122,15 +122,16 @@ h2 {
   }
   h1 {
     font-size: 34px;
-    margin-bottom: 18px;
+    margin-bottom: 28px;
   }
   .bio,
   .links li {
-    font-size: 21px;
+    font-size: 18px;
   }
   h2 {
     font-size: 22px;
     margin-top: 52px;
+    margin-bottom: 22px;
   }
   .signup input,
   .signup button {
@@ -190,8 +191,8 @@ h2 {
   cursor: default;
 }
 .form-status {
-  font-size: 16px;
-  line-height: 1.45;
+  font-size: 15px;
+  line-height: 1.55;
   margin: 4px 0 0;
 }
 .honeypot {
