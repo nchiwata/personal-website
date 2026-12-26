@@ -37,7 +37,7 @@ h1 {
 }
 
 .bio {
-  font-size: 14pt;
+  font-size: 12pt;
   line-height: 1.6;
   margin: 0 0 16px;
 }
@@ -59,7 +59,7 @@ h2 {
   font-size: 20px;
   font-weight: 700;
   line-height: 0;
-  margin: 38px 0 10px;
+  margin: 38px 0 14px;
 }
 
 .links {
