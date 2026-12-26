@@ -4,6 +4,11 @@ import { content as c } from './content.js'
 // One page, one column, top to bottom.
 // name -> bio -> read more -> ministry -> personal -> newsletter -> contact
 export default function App() {
+  const path = window.location.pathname
+    .replace(/\/index\.html$/, '')
+    .replace(/\/+$/, '')
+  if (path.endsWith('/newsletter')) return <NewsletterPage />
+
   const [open, setOpen] = useState(false)
 
   // Anchor links such as nobukichiwata.xyz/#newsletter land straight on
@@ -58,6 +63,24 @@ export default function App() {
         <h2>{c.contactHeading}</h2>
         <p className="bio">{c.contactText}</p>
         <ContactForm />
+      </section>
+    </main>
+  )
+}
+
+function NewsletterPage() {
+  return (
+    <main className="page">
+      <h1>
+        <a className="site-title-link" href="/">
+          {c.name}
+        </a>
+      </h1>
+
+      <section>
+        <h2>{c.newsletterHeading}</h2>
+        <p className="bio">{c.newsletterText}</p>
+        <BeehiivEmbed />
       </section>
     </main>
   )
